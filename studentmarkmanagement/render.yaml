@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: student-mark-management
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/marks
+    envVars:
+      - key: H2_CONSOLE_ENABLED
+        value: "false"
