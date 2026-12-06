@@ -1,3 +1,1 @@
-Student Mark Management System
-
-studentmarkmanagmentcomplete.onrender.com
+https://studentmarkmanagmentcomplete.onrender.com?utm_source=chatgpt.com
