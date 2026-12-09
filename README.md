@@ -4,7 +4,21 @@ Student Mark Management System
 The Student Mark Management System is a web-based application designed to manage student academic records efficiently. It allows users to insert, store, view, and manage student marks and details in an organized manner.
 
 The system simplifies student mark management by providing an easy-to-use interface to maintain student information and generate academic reports.
-
+studentmarkmanagmentcomplete/
+│
+├── studentmarkmanagement/
+│   ├── src/
+│   │   └── (Java source files)
+│   │
+│   ├── (HTML files)
+│   └── (Other project resources)
+│
+├── .gitignore
+├── README.md
+│
+├── Screenshot 2026-12-07 005150.png
+├── Screenshot 2026-12-07 005356.png
+└── Screenshot 2026-12-07 005406.png
 🌐 Live Demo
 
 Deployed Application:
